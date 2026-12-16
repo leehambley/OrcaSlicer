@@ -7,6 +7,7 @@
 #include "libslic3r/PresetBundle.hpp"
 #include "libslic3r/Preset.hpp"
 #include "ParamsPanel.hpp"
+#include "TouchScroll.hpp"
 #include "Tab.hpp"
 #include "MainFrame.hpp"
 #include "GUI_App.hpp"
@@ -414,6 +415,7 @@ ParamsPanel::ParamsPanel( wxWindow* parent, wxWindowID id, const wxPoint& pos, c
 
     m_page_view->SetSizer(m_page_sizer);
     m_page_view->SetScrollbars(1, FromDIP(20), 1, 2);
+    enable_touch_scroll(m_page_view);
     //m_page_view->SetScrollRate( 5, 5 );
 
     if (m_mode_region)
